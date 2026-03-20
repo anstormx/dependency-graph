@@ -1,10 +1,5 @@
 export type ToolkitSlug = "googlesuper" | "github";
 
-export type ToolSummary = {
-  slug: string;
-  name?: string;
-};
-
 export type ToolDetail = {
   slug: string;
   name: string;

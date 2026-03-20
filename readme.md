@@ -14,7 +14,7 @@ This repo generates a dependency graph for Composio tools in the **Google Super*
 
 3) Generate artifacts:
 
-- `npm run build:graph`
+- `npm run build`
 
 Outputs are written to:
 

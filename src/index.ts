@@ -12,6 +12,12 @@ import { normalizeTool } from "./inference.ts";
 import { renderHtml, renderSummary } from "./renderers.ts";
 
 async function main(): Promise<void> {
+  // Translate --refresh CLI flag (used by build:refresh script) into the env var
+  // that api.ts checks, so cache bypass works from both the CLI and env.
+  if (process.argv.includes("--refresh")) {
+    process.env.REFRESH_TOOLS = "1";
+  }
+
   assertApiKey();
   await ensureDirectories();
 

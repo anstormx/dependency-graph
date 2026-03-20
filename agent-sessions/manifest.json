@@ -1,0 +1,38 @@
+{
+  "mode": "collected",
+  "generatedAt": "2026-03-19T00:01:58.039Z",
+  "projectRoot": "/mnt/e/dep-graph",
+  "outputDir": "/mnt/e/dep-graph/agent-sessions",
+  "windowMinutes": 90,
+  "cutoffTime": "2026-03-18T22:31:58.035Z",
+  "providers": {
+    "codex": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /home/anstorm/.codex/sessions",
+      "artifacts": []
+    },
+    "claude": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /home/anstorm/.claude/projects",
+      "artifacts": []
+    },
+    "opencode": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /home/anstorm/.local/share/opencode/opencode.db",
+      "artifacts": []
+    },
+    "cursor": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "No Cursor workspaceStorage directory found",
+      "artifacts": []
+    }
+  },
+  "artifacts": [],
+  "totalArtifacts": 0,
+  "emptyUploadApproved": true,
+  "emptyUploadApprovedAt": "2026-03-19T00:02:16.916Z"
+}

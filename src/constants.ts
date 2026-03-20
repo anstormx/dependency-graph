@@ -1,7 +1,6 @@
 export const TOOLKITS = ["googlesuper", "github"] as const;
 export const CACHE_DIR = ".cache";
 export const ARTIFACTS_DIR = "artifacts";
-export const TOOLKIT_VERSIONS = "latest";
 
 export const DISCOVERY_VERBS = new Set([
   "get",
